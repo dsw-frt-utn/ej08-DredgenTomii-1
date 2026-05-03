@@ -7,12 +7,17 @@
             ProductHelper helper = new ProductHelper();
      
             long codigo = 123;
-            string descripcion = "Teclado Mecánico RGB";
+            string descripcion = "Teclado Mecanico RGB";
             decimal precio = 45000.50m;
 
             string resultado = helper.ObtenerEtiquetaProducto(codigo, descripcion, precio);
 
             Console.WriteLine(resultado);
+            
+            Problema2 ej2 = new Problema2();
+            string resumen = ej2.CrearResumenVenta(234, "Teclado", 2, 1500.50m);
+            Console.WriteLine("");
+            Console.WriteLine(resumen);
         }
     }
 }
