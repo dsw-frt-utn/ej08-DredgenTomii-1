@@ -27,6 +27,10 @@
             Console.WriteLine("");
             Console.WriteLine(resultado2);
 
+            Problema4 ej4 = new Problema4();
+            double notaFinal = ej4.CalcularPromedio(12,5,6);
+            Console.WriteLine("");
+            Console.WriteLine(notaFinal);
         }
     }
 }
