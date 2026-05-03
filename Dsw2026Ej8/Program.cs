@@ -5,7 +5,7 @@
         static void Main(string[] args)
         {
             ProductHelper helper = new ProductHelper();
-     
+
             long codigo = 123;
             string descripcion = "Teclado Mecanico RGB";
             decimal precio = 45000.50m;
@@ -13,11 +13,20 @@
             string resultado = helper.ObtenerEtiquetaProducto(codigo, descripcion, precio);
 
             Console.WriteLine(resultado);
-            
+
             Problema2 ej2 = new Problema2();
             string resumen = ej2.CrearResumenVenta(234, "Teclado", 2, 1500.50m);
             Console.WriteLine("");
             Console.WriteLine(resumen);
+
+            int numero = 100;
+            Product producto = new Product { Description = "Producto Original" };
+
+            Problema3 ej3 = new Problema3();
+            string resultado2 = ej3.CompararCopias(numero, producto);
+            Console.WriteLine("");
+            Console.WriteLine(resultado2);
+
         }
     }
 }
