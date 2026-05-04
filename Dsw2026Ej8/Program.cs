@@ -31,6 +31,20 @@
             double notaFinal = ej4.CalcularPromedio(12,5,6);
             Console.WriteLine("");
             Console.WriteLine(notaFinal);
+
+            Problema5 problema5 = new Problema5();
+
+            Sale miVentaMinorista = new RetailSale { Amount = 1000m };
+
+            Sale miVentaMayorista = new WholesaleSale { Amount = 1000m };
+
+            Console.WriteLine("");
+
+            decimal totalMinorista = problema5.ObtenerImporteFinal(miVentaMinorista);
+            Console.WriteLine($"Total Venta Minorista: ${totalMinorista}");
+
+            decimal totalMayorista = problema5.ObtenerImporteFinal(miVentaMayorista);
+            Console.WriteLine($"Total Venta Mayorista: ${totalMayorista}");
         }
     }
 }
