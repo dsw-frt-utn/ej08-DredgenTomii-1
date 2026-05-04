@@ -45,6 +45,16 @@
 
             decimal totalMayorista = problema5.ObtenerImporteFinal(miVentaMayorista);
             Console.WriteLine($"Total Venta Mayorista: ${totalMayorista}");
+
+
+            Problema6 ej6 = new Problema6();
+            Console.WriteLine("");
+
+            string prueba1 = "   ab 15 cd   ";
+            Console.WriteLine(ej6.NormalizarCodigoProducto(prueba1));
+            
+            string prueba2 = null;
+            Console.WriteLine(ej6.NormalizarCodigoProducto(prueba2));
         }
     }
 }
